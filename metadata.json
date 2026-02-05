@@ -1,0 +1,7 @@
+{
+  "name": "ZenHabit AI",
+  "description": "A visually stunning habit tracker powered by Gemini Live API for real-time voice interaction and habit management.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
